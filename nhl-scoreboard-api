@@ -1,0 +1,17 @@
+# Navigate to project folder
+cd nhl-scoreboard-api
+
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial NHL scoreboard API"
+
+# Create GitHub repo (on GitHub.com)
+# Then connect it:
+git remote add origin https://github.com/YOUR_USERNAME/nhl-scoreboard-api.git
+git branch -M main
+git push -u origin main
